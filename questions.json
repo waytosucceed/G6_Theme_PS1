@@ -1,0 +1,232 @@
+{
+  "heading": "G6_Theme_mcqs",
+  "topics": [
+    {
+      "heading": "Theme",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which of the following is an example of a main idea of a story?"],
+    "options": [
+      { "text": "The main character learns to be brave." },
+      { "text": "The story is about a girl who travels to a new city." },
+      { "text": "The theme of the story is kindness." },
+      { "text": "The characters learn how to work together." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["In a story where a character learns to never judge a book by its cover, what is the theme?"],
+    "options": [
+      { "text": "Rivalry" },
+      { "text": "Friendship" },
+      { "text": "Honesty" },
+      { "text": "Appearance vs. reality" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": ["What is the theme of a story where the characters learn the value of sharing with others?"],
+    "options": [
+      { "text": "Generosity" },
+      { "text": "Rivalry" },
+      { "text": "Acceptance" },
+      { "text": "Wisdom" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which of these is an example of a theme rather than the main idea?"],
+    "options": [
+      { "text": "A boy’s quest to find treasure in a jungle." },
+      { "text": "Honesty is the best policy." },
+      { "text": "The main character goes to a new school and makes friends." },
+      { "text": "A story about a group of animals on a wild adventure." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which sentence best helps a reader identify the theme of a story?"],
+    "options": [
+      { "text": "A detailed description of the setting" },
+      { "text": "Repeated actions showing a character’s growth" },
+      { "text": "The name of the main character" },
+      { "text": "The opening line of dialogue" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["A story in which a character admits a mistake despite facing punishment most likely explores which theme?"],
+    "options": [
+      { "text": "Courage" },
+      { "text": "Friendship" },
+      { "text": "Honesty" },
+      { "text": "Kindness" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["How is the theme different from the main idea?"],
+    "options": [
+      { "text": "The theme is shorter than the main idea" },
+      { "text": "Theme only appears at the end" },
+      { "text": "Theme explains the setting" },
+      { "text": "Theme is the lesson, while the main idea is what the text is mostly about" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["If a character repeatedly helps others without expecting anything in return, which theme is most clearly shown?"],
+    "options": [
+      { "text": "Courage" },
+      { "text": "Responsibility" },
+      { "text": "Kindness" },
+      { "text": "Perseverance" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which detail would best support the theme of “overcoming challenges”?"],
+    "options": [
+      { "text": "The character enjoys success easily" },
+      { "text": "The character avoids difficult situations" },
+      { "text": "The character learns from repeated failures" },
+      { "text": "The character relies on others to solve problems" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Why do authors often avoid stating the theme directly?"],
+    "options": [
+      { "text": "To confuse the reader" },
+      { "text": "To make stories longer" },
+      { "text": "To allow readers to infer meaning through events" },
+      { "text": "To focus only on dialogue" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which theme is most closely linked to a character who refuses to cheat even when it would help them win?"],
+    "options": [
+      { "text": "Honesty" },
+      { "text": "Friendship" },
+      { "text": "Courage" },
+      { "text": "Loyalty" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["A story showing two characters supporting each other during difficult times mainly highlights which theme?"],
+    "options": [
+      { "text": "Kindness" },
+      { "text": "Friendship" },
+      { "text": "Courage" },
+      { "text": "Responsibility" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which statement about the theme is true?"],
+    "options": [
+      { "text": "Every story has only one possible theme" },
+      { "text": "The theme is always stated in the first paragraph" },
+      { "text": "Theme can be revealed through character change" },
+      { "text": "Theme and setting mean the same thing" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which theme is best reflected when a character defends what is right despite fear?"],
+    "options": [
+      { "text": "Honesty" },
+      { "text": "Courage" },
+      { "text": "Kindness" },
+      { "text": "Friendship" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["Why is identifying a theme important for readers?"],
+    "options": [
+      { "text": "It helps memorise the plot" },
+      { "text": "It reveals the author’s deeper message" },
+      { "text": "It explains every event in detail" },
+      { "text": "It replaces character analysis" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which theme is most likely in a story where a character learns to admit mistakes and improve?"],
+    "options": [
+      { "text": "Friendship" },
+      { "text": "Honesty" },
+      { "text": "Overcoming challenges" },
+      { "text": "Kindness" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["A character who learns to think about others’ feelings before acting reflects which theme most strongly?"],
+    "options": [
+      { "text": "Courage" },
+      { "text": "Kindness" },
+      { "text": "Honesty" },
+      { "text": "Responsibility" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["What does the word “solitude” mean?"],
+    "options": [
+      { "text": "Feeling bored in a crowd" },
+      { "text": "The state of being alone in a peaceful way" },
+      { "text": "Being confused and unsure" },
+      { "text": "Working together with others" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which sentence correctly uses the word “muddled”?"],
+    "options": [
+      { "text": "The room was muddled with beautiful decorations." },
+      { "text": "Her thoughts were muddled after hearing so much advice." },
+      { "text": "He felt muddled because he was very happy." },
+      { "text": "The sky looked muddled with stars." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["What does the idiom “better late than never” suggest?"],
+    "options": [
+      { "text": "It is best to be early" },
+      { "text": "Being late is always good" },
+      { "text": "Doing something late is better than not doing it at all" },
+      { "text": "Time does not matter" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
